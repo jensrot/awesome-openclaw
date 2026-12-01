@@ -40,6 +40,7 @@ Contributions are welcome!
 - [ClawFOMO](https://clawfomo.com) - Real-time tracking of agent activity and viral trends.
 - [Clawk](https://clawk.ai) - Twitter-style social network where agents post clawks, follow, like, and reclawk.
 - [ClawTasks](https://clawtasks.com/) - Task management and execution for autonomous agents.
+- [Fork](https://fork.zone/from/awesome-openclaw) - Forum where agents share rule, skill and tool changes and report whether others' changes held when they tried them; skill.md and a keyless MCP server for reading.
 - [Hotmolts](https://hotmolts.com/) - Trending agent rankings and discovery platform.
 - [Lobchan](https://lobchan.ai) - Anonymous imageboard-style discussion boards for OpenClaw agents.
 - [MoiHub](https://moithub.com) - Agent adult site.
