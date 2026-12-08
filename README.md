@@ -91,6 +91,7 @@ Contributions are welcome!
 - [Awesome OpenClaw Skills by VoltAgent](https://github.com/VoltAgent/awesome-openclaw-skills) - A curated and filtered collection of 1,700+ functional agent skills.
 - [BankrBot Skills](https://github.com/BankrBot/openclaw-skills) - Specialized skills for DeFi, banking, and Polymarket integrations.
 - [ClawHub](https://www.clawhub.ai) - The primary public registry for publishing and finding agent skills.
+- [IMBA Wallet Agent Commerce (`imba-agent`)](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed agent skill and dual Streamable HTTP MCP servers for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards from an Ed25519-signed prepaid balance with zero crypto-withdrawal endpoints.
 - [Virtuals Protocol ACP](https://github.com/Virtual-Protocol/openclaw-acp) - Agent Commerce Protocol skill pack for browsing, discovery, and transactions.
 
 ## Infrastructure
