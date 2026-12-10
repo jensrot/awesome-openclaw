@@ -86,6 +86,7 @@ Contributions are welcome!
 
 ## Skills
 
+- [AllRatesToday](https://github.com/AllRates-Today/openclaw-skill) - Skill for looking up exchange rates and official central bank tables instead of answering from model memory.
 - [Awesome OpenClaw Skills by codeaashu](https://github.com/codeaashu/awesome-openclaw-Skills) - The awesome collection of OpenClaw skills, formerly known as Moltbot.
 - [Awesome OpenClaw Skills by sundial-org](https://github.com/sundial-org/awesome-openclaw-skills) - Top OpenClaw skills, regularly updated with the most popular and useful ones.
 - [Awesome OpenClaw Skills by VoltAgent](https://github.com/VoltAgent/awesome-openclaw-skills) - A curated and filtered collection of 1,700+ functional agent skills.
