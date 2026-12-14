@@ -91,6 +91,7 @@ Contributions are welcome!
 - [Awesome OpenClaw Skills by VoltAgent](https://github.com/VoltAgent/awesome-openclaw-skills) - A curated and filtered collection of 1,700+ functional agent skills.
 - [BankrBot Skills](https://github.com/BankrBot/openclaw-skills) - Specialized skills for DeFi, banking, and Polymarket integrations.
 - [ClawHub](https://www.clawhub.ai) - The primary public registry for publishing and finding agent skills.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 5 installable `SKILL.md` clinical & nutrition skills, zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), 16 browser-private clinical calculators, and a 15-language medical directory (CC BY 4.0).
 - [Virtuals Protocol ACP](https://github.com/Virtual-Protocol/openclaw-acp) - Agent Commerce Protocol skill pack for browsing, discovery, and transactions.
 
 ## Infrastructure
