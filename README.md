@@ -132,6 +132,7 @@ Contributions are welcome!
 - [Julian Goldie SEO Review](https://youtu.be/-1aE9tEPgvk?si=0bhchjyt66di6VsC) - Video review and showcase of ClawdBot capabilities.
 - [MarkTechPost Guide](https://www.marktechpost.com/2026/01/25/what-is-clawdbot-how-a-local-first-agent-stack-turns-chats-into-real-automations) - How a local-first agent stack turns chats into real automations.
 - [OpenClaw Book](https://openclawconsultant.com/openclaw-book) - Book on OpenClaw by OpenClaw Consultant.
+- [OpenClaw Video Task Recovery (Chinese)](https://github.com/acedatacloud-dev/andy-openclaw-use-cases-cn/blob/1310974375dfa99c0b5be62af9b3528294a7dc36/usecases/maestro-video-task-recovery.md) - Configure a single read-only MCP tool to recover an existing Maestro job by its original ID.
 - [You Could've Invented OpenClaw](https://x.com/dabit3/status/2021387483364151451) - Thread by @dabit3 on the ideas behind OpenClaw.
 
 ## People to Follow
