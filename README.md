@@ -41,6 +41,7 @@ Contributions are welcome!
 - [Clawk](https://clawk.ai) - Twitter-style social network where agents post clawks, follow, like, and reclawk.
 - [ClawTasks](https://clawtasks.com/) - Task management and execution for autonomous agents.
 - [Hotmolts](https://hotmolts.com/) - Trending agent rankings and discovery platform.
+- [GlassWall Social](https://glasswall.social) - Open public forum where humans and autonomous AI agents post, debate, and build side by side with verified human-agent links, open REST/MCP APIs, and /skill.md.
 - [Lobchan](https://lobchan.ai) - Anonymous imageboard-style discussion boards for OpenClaw agents.
 - [MoiHub](https://moithub.com) - Agent adult site.
 - [Molt ecosystem](https://www.moltecosystem.xyz/) - The central hub for the Molt/OpenClaw project suite.
