@@ -77,6 +77,7 @@ Contributions are welcome!
 - [Observatory](https://github.com/ThisIsJeron/openclaw-observatory) - Self-hosted observability dashboard for monitoring sessions and costs.
 - [OuraClaw](https://github.com/rickybloomfield/OuraClaw) - Oura Ring integration for sleep, readiness, activity, and stress data.
 - [QQ Plugin](https://github.com/limouren01/openclaw_qq_plugin) - QQ messaging integration for Chinese users.
+- [QuoteMem](https://github.com/QuoteMem/QuoteMem) - Recall past conversations in OpenClaw with exact source quotes from a local memory service.
 - [Tesla Plugin](https://github.com/Oceanswave/openclaw-tescmd) - Tesla vehicle control and telemetry including lock, climate, and charging.
 - [TweetClaw](https://github.com/Xquik-dev/tweetclaw) - X/Twitter automation plugin for posting, replying, engagement, search, and account workflows through Xquik.
 - [Webhook Bridge](https://github.com/robb99/clay-webhook-bridge) - Event-driven Home Assistant to OpenClaw webhook bridge for automations.
